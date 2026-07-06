@@ -1,0 +1,25 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha",
+    "coverage": "c8 npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0"
+  },
+  "dependencies": {
+    "c8": "^11.0.0",
+    "chai": "^4.5.0",
+    "mocha": "^11.7.6",
+    "mochawesome": "^7.1.4"
+  },
+  "lint": "eslint ./ --fix"
+}
