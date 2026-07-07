@@ -1,4 +1,8 @@
 {
-  "spec": "test/**/*/*.spec.js",
-  "reporter": "mochawesome"
+  "spec": [
+    "test/**/*.spec.js",
+    "test/**/*.test.js"
+  ],
+  "reporter": "mochawesome",
+  "require": "test/setup.js"
 }
